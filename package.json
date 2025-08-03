@@ -1,0 +1,24 @@
+{
+  "name": "retrify",
+  "version": "1.0.0",
+  "description": "A universal retry utility for JavaScript/Node.js",
+  "main": "src/index.js",
+  "license": "MIT",
+  "keywords": [
+    "retry",
+    "utility",
+    "node",
+    "async"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eranees/retrify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eranees/retrify/issues"
+  },
+  "homepage": "https://github.com/eranees/retrify#readme",
+  "scripts": {
+    "test": "jest --runInBand"
+  }
+}
